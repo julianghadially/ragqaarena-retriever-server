@@ -1,0 +1,14 @@
+# Heavy retrieval data -- never commit the 4GB corpus/index
+data/
+*.pt
+*.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+uv.lock
